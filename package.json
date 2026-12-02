@@ -13,7 +13,7 @@
     "volt": "volt"
   },
   "dependencies": {
-    "@ai-sdk/amazon-bedrock": "^5.0.146",
+    "@ai-sdk/amazon-bedrock": "^5.0.147",
     "@dotenvx/dotenvx": "^2.38.2",
     "@voltagent/cli": "^0.1.21",
     "@voltagent/core": "^2.11.1",
@@ -24,8 +24,8 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
-    "@types/node": "^26.6.6",
+    "@biomejs/biome": "^2.6.9",
+    "@types/node": "^26.6.7",
     "tsdown": "^0.23.7",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
