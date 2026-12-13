@@ -13,14 +13,14 @@
     "volt": "volt"
   },
   "dependencies": {
-    "@ai-sdk/amazon-bedrock": "^5.0.154",
+    "@ai-sdk/amazon-bedrock": "^5.0.155",
     "@dotenvx/dotenvx": "^2.38.2",
     "@voltagent/cli": "^0.1.21",
     "@voltagent/core": "^2.11.1",
     "@voltagent/libsql": "^2.1.2",
     "@voltagent/logger": "^2.0.2",
     "@voltagent/server-hono": "^2.0.14",
-    "ai": "^7.1.0",
+    "ai": "^7.1.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -36,7 +36,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.28.0",
+      "version": "12.29.0",
       "onFail": "download"
     },
     "runtime": {
