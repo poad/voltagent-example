@@ -13,21 +13,21 @@
     "volt": "volt"
   },
   "dependencies": {
-    "@ai-sdk/amazon-bedrock": "^5.0.160",
+    "@ai-sdk/amazon-bedrock": "^5.0.161",
     "@dotenvx/dotenvx": "^2.38.2",
     "@voltagent/cli": "^0.1.21",
     "@voltagent/core": "^2.11.1",
     "@voltagent/libsql": "^2.1.2",
     "@voltagent/logger": "^2.0.2",
     "@voltagent/server-hono": "^2.0.14",
-    "ai": "^7.1.4",
+    "ai": "^7.1.5",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.10",
+    "@biomejs/biome": "^2.6.11",
     "@types/node": "^26.6.12",
     "tsdown": "^0.23.10",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2"
   },
   "engines": {
