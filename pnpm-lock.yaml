@@ -866,8 +866,8 @@ packages:
     peerDependencies:
       graphql: ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
 
-  '@hono/node-server@2.1.11':
-    resolution: {integrity: sha512-KzKz9vl4vvr1vgLHamj+g5uonbrj5NwAdO3yzOS6cd2HjALVeOgTgeZOyAzNxejbkfOOPIcvuf/Tg8l1pEFLog==}
+  '@hono/node-server@2.1.12':
+    resolution: {integrity: sha512-OgjlUO5pFUPNRYfymDdtefyUZyzD8cEf5PspbyL/zypoJpQnJVpkllrVA52JUhIM4te4f7atommq9hqij4MqHQ==}
     engines: {node: '>=20'}
     peerDependencies:
       hono: ^4 || ^5.0.0-0
@@ -1346,8 +1346,8 @@ packages:
     resolution: {integrity: sha512-t09vSN3MdfsyCHoFcTRCH/iUtG7OJ0CsjzB8cjAmKc/va/kIgeDI/TxsigdncE/4be734m0cvIYwNaV4i2XqAw==}
     engines: {node: '>=10'}
 
-  '@smithy/core@3.42.1':
-    resolution: {integrity: sha512-j+w0qglaXu1XIrNyhKS/rPr4nMghZ0/xmiVMJnNiWMvAV8JYSLaht8xGMUPMM6FMjfb952H8kuGBvfhwm/t4FQ==}
+  '@smithy/core@3.43.0':
+    resolution: {integrity: sha512-J6IP+h0UeQw5N1Owpm0dONIrJYpEJA0MbWGrjOdx7V16U+x7z5iFKLDlqZurKFf6g7eOxl6kyPN7LmvDSbsjZA==}
     engines: {node: '>=18.0.0'}
 
   '@smithy/eventstream-codec@4.5.2':
@@ -2241,8 +2241,8 @@ packages:
   fast-uri@3.1.9:
     resolution: {integrity: sha512-hS/0Wt3Ya043oKXs0sIxrMpKQITXhMLIrVAKKXi4gozGC9v7YRWVnXIZzjNPTO02M9BdxLCWqK1yRXgNziVyJQ==}
 
-  fastq@1.20.3:
-    resolution: {integrity: sha512-XKv5nnLs6nLF71NgiKJLIZFLkPyIEuOselLG7ujZnGrRfQK8HpvY+WqKhAJUAdLomwVHErVS4LfxFlPq0/FTAw==}
+  fastq@1.20.5:
+    resolution: {integrity: sha512-+dv5giXJKX0KDuv811PTv40wzmuwvan6gane0VJdtiThfHRFUzPIKp+Q9e1kT/oanUDCgj7ppIp8X2E2JWt8KQ==}
 
   fdir@6.5.0:
     resolution: {integrity: sha512-tIbYtZbucOs0BRGqPJkshJUYdL+SDH7dVM8gjy+ERp3WAUjLEFJE+02kanyHtwjWOnwrKYBiwAmM0p4kLJAnXg==}
@@ -2433,8 +2433,8 @@ packages:
   help-me@5.0.0:
     resolution: {integrity: sha512-7xgomUX6ADmcYzFik0HzAxh/73YlKR9bmFzf51CZwR+b6YtzU2m0u49hQCqV6SvlqIqsaxovfwdvbnsw3b/zpg==}
 
-  hono@4.13.26:
-    resolution: {integrity: sha512-VHFrQfA69ha3J0bpxZ0P0GgoKVv6vMH6kmhYC5jmWfRrDt3z5GspR7UrCSyDAc63reI9VvsfdWvPUXjzNU3xYQ==}
+  hono@4.13.27:
+    resolution: {integrity: sha512-5C6wX4P3eIpQpE7bLNu5ED904q9OrKPP4DkXBlu/PAW20332ttTi/bbZF9j5PC60g7jkSxe6BOzkB6XLciq2mQ==}
     engines: {node: '>=16.9.0'}
 
   hookable@6.1.2:
@@ -4290,13 +4290,13 @@ snapshots:
     dependencies:
       graphql: 16.15.0
 
-  '@hono/node-server@2.1.11(hono@4.13.26)':
+  '@hono/node-server@2.1.12(hono@4.13.27)':
     dependencies:
-      hono: 4.13.26
+      hono: 4.13.27
 
-  '@hono/swagger-ui@0.5.3(hono@4.13.26)':
+  '@hono/swagger-ui@0.5.3(hono@4.13.27)':
     dependencies:
-      hono: 4.13.26
+      hono: 4.13.27
 
   '@inquirer/external-editor@1.0.3(@types/node@26.6.12)':
     dependencies:
@@ -4369,7 +4369,7 @@ snapshots:
 
   '@modelcontextprotocol/sdk@1.32.2(supports-color@7.2.0)(zod@4.6.7)':
     dependencies:
-      '@hono/node-server': 2.1.11(hono@4.13.26)
+      '@hono/node-server': 2.1.12(hono@4.13.27)
       ajv: 8.20.0
       ajv-formats: 3.0.1
       content-type: 1.0.5
@@ -4379,7 +4379,7 @@ snapshots:
       eventsource-parser: 3.1.1
       express: 5.3.0(supports-color@7.2.0)
       express-rate-limit: 8.7.6(express@5.3.0(supports-color@7.2.0))(supports-color@7.2.0)
-      hono: 4.13.26
+      hono: 4.13.27
       jose: 6.3.1
       json-schema-typed: 8.0.2
       pkce-challenge: 5.0.2
@@ -4413,7 +4413,7 @@ snapshots:
   '@nodelib/fs.walk@1.2.8':
     dependencies:
       '@nodelib/fs.scandir': 2.1.5
-      fastq: 1.20.3
+      fastq: 1.20.5
 
   '@opentelemetry/api-logs@0.203.0':
     dependencies:
@@ -4828,14 +4828,14 @@ snapshots:
 
   '@sindresorhus/is@4.6.0': {}
 
-  '@smithy/core@3.42.1':
+  '@smithy/core@3.43.0':
     dependencies:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@smithy/eventstream-codec@4.5.2':
     dependencies:
-      '@smithy/core': 3.42.1
+      '@smithy/core': 3.43.0
       tslib: 2.9.1
 
   '@smithy/types@4.21.0':
@@ -4844,7 +4844,7 @@ snapshots:
 
   '@smithy/util-utf8@4.5.2':
     dependencies:
-      '@smithy/core': 3.42.1
+      '@smithy/core': 3.43.0
       tslib: 2.9.1
 
   '@so-ric/colorspace@1.1.6':
@@ -5232,8 +5232,8 @@ snapshots:
 
   '@voltagent/server-hono@2.0.14(@voltagent/core@2.11.1(@ai-sdk/provider-utils@4.0.69(zod@4.6.7))(@ai-sdk/provider@3.0.19)(@voltagent/logger@2.0.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0))(ai@7.1.5(zod@4.6.7))(debug@4.3.2(supports-color@7.2.0))(graphql@16.15.0)(supports-color@7.2.0)(ws@8.23.2)(zod@4.6.7))(ai@7.1.5(zod@4.6.7))(supports-color@7.2.0)(zod@4.6.7)':
     dependencies:
-      '@hono/node-server': 2.1.11(hono@4.13.26)
-      '@hono/swagger-ui': 0.5.3(hono@4.13.26)
+      '@hono/node-server': 2.1.12(hono@4.13.27)
+      '@hono/swagger-ui': 0.5.3(hono@4.13.27)
       '@voltagent/a2a-server': 2.0.3(@voltagent/core@2.11.1(@ai-sdk/provider-utils@4.0.69(zod@4.6.7))(@ai-sdk/provider@3.0.19)(@voltagent/logger@2.0.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0))(ai@7.1.5(zod@4.6.7))(debug@4.3.2(supports-color@7.2.0))(graphql@16.15.0)(supports-color@7.2.0)(ws@8.23.2)(zod@4.6.7))(supports-color@7.2.0)
       '@voltagent/core': 2.11.1(@ai-sdk/provider-utils@4.0.69(zod@4.6.7))(@ai-sdk/provider@3.0.19)(@voltagent/logger@2.0.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0))(ai@7.1.5(zod@4.6.7))(debug@4.3.2(supports-color@7.2.0))(graphql@16.15.0)(supports-color@7.2.0)(ws@8.23.2)(zod@4.6.7)
       '@voltagent/internal': 1.0.3
@@ -5241,7 +5241,7 @@ snapshots:
       '@voltagent/resumable-streams': 2.0.2(@voltagent/core@2.11.1(@ai-sdk/provider-utils@4.0.69(zod@4.6.7))(@ai-sdk/provider@3.0.19)(@voltagent/logger@2.0.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0))(ai@7.1.5(zod@4.6.7))(debug@4.3.2(supports-color@7.2.0))(graphql@16.15.0)(supports-color@7.2.0)(ws@8.23.2)(zod@4.6.7))(ai@7.1.5(zod@4.6.7))
       '@voltagent/server-core': 2.1.20(@voltagent/core@2.11.1(@ai-sdk/provider-utils@4.0.69(zod@4.6.7))(@ai-sdk/provider@3.0.19)(@voltagent/logger@2.0.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0))(ai@7.1.5(zod@4.6.7))(debug@4.3.2(supports-color@7.2.0))(graphql@16.15.0)(supports-color@7.2.0)(ws@8.23.2)(zod@4.6.7))(supports-color@7.2.0)(zod@4.6.7)
       fetch-to-node: 2.1.0
-      hono: 4.13.26
+      hono: 4.13.27
       openapi3-ts: 4.6.3
       zod: 4.6.7
     transitivePeerDependencies:
@@ -5945,7 +5945,7 @@ snapshots:
 
   fast-uri@3.1.9: {}
 
-  fastq@1.20.3:
+  fastq@1.20.5:
     dependencies:
       reusify: 1.1.0
 
@@ -6159,7 +6159,7 @@ snapshots:
 
   help-me@5.0.0: {}
 
-  hono@4.13.26: {}
+  hono@4.13.27: {}
 
   hookable@6.1.2: {}
 
