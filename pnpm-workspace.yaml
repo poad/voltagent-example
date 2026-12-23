@@ -22,6 +22,7 @@ overrides:
   axios@>=0.27.2 <0.34.0: ^0.34.0
   cross-spawn@>=7.0.0 <7.1.0: ^7.1.0
   got@<11.8.5: ^11.8.5
+  npm-check-updates@<23.1.0: ^23.1.0
   pino: '^10'
   semver: '>=7'
   undici: '>=6'
