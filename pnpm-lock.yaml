@@ -203,8 +203,8 @@ importers:
   .:
     dependencies:
       '@ai-sdk/amazon-bedrock':
-        specifier: ^5.0.163
-        version: 5.0.163(zod@4.6.7)
+        specifier: ^5.0.165
+        version: 5.0.165(zod@4.6.7)
       '@dotenvx/dotenvx':
         specifier: ^2.38.2
         version: 2.38.2
@@ -261,8 +261,8 @@ packages:
     peerDependencies:
       zod: ^4.6.6
 
-  '@ai-sdk/amazon-bedrock@5.0.163':
-    resolution: {integrity: sha512-gbAecVjpzQWx9HvqG4eAYGVhklQ1DCYIVKy29FKxuTa6VnnSXVnoraQkHkpDKFPO3i+sqzkgItpfUHggTAjaAQ==}
+  '@ai-sdk/amazon-bedrock@5.0.165':
+    resolution: {integrity: sha512-HYGAf5PuCtGbowR6Mwc8b8KfKUmaJS1lKb9cxh6wAnRoWPeZyvurlhhQQwdO1HQ2Bj0hhY1OXq+vpmtvyMfKFA==}
     engines: {node: '>=22'}
     peerDependencies:
       zod: ^4.6.6
@@ -273,14 +273,14 @@ packages:
     peerDependencies:
       zod: ^4.6.6
 
-  '@ai-sdk/anthropic@4.0.121':
-    resolution: {integrity: sha512-+Ij+QVeXQNPa6eej304FB5eK/RMpKJJKofpoPYOaFSYRcc9y4loy0I3QAknYPO/inxkO69z6hYFcgYnyHYWcEA==}
+  '@ai-sdk/anthropic@4.0.123':
+    resolution: {integrity: sha512-nMZKTk5w9FuZtLBQuSrudUFlka48soZ/n9VIED86AygLcsGIDp+jlzlP+sJKhTUVzUvmlJYgXqu13MOVrUOKWg==}
     engines: {node: '>=22'}
     peerDependencies:
       zod: ^4.6.6
 
-  '@ai-sdk/azure@3.0.160':
-    resolution: {integrity: sha512-MtSvqWh1Mk7NCV9mc+6H78+jYWwdQ0aLaaPJrW1yban31Or5IquNr9eivoiQxXuOOFP5ISKddsuXv2sypANsCg==}
+  '@ai-sdk/azure@3.0.162':
+    resolution: {integrity: sha512-up23zArpweyOeeqLTw9K8U3ye7sKyzkUDYx9NZ+r1yEBOaAOdeFcdKq00IVNt4Q4OofmULW1WalQjaTOm3x7zg==}
     engines: {node: '>=18'}
     peerDependencies:
       zod: ^4.6.6
@@ -357,8 +357,14 @@ packages:
     peerDependencies:
       zod: ^4.6.6
 
-  '@ai-sdk/openai@4.0.136':
-    resolution: {integrity: sha512-ivbQakuvInsF5F9Sid/Sn8OceUTTYK2wGz1Z+g/vJdA3Wvqmuq7Xf8pgGIqOW1JkWKgV5J3huqiZII+UnjPlDw==}
+  '@ai-sdk/openai@3.0.150':
+    resolution: {integrity: sha512-GKUXL4rBskHCFTSaMtW+NOkxrLyaBSmuuMDqswx01s+Bf3A7UNuBVUdb8Ctms1EmHjBRd+ZBh1r044XIlvB1KQ==}
+    engines: {node: '>=18'}
+    peerDependencies:
+      zod: ^4.6.6
+
+  '@ai-sdk/openai@4.0.138':
+    resolution: {integrity: sha512-ni10iazWi1ZYdHNxYCujG3LVWj0QqaqiebsDRAi4GaFwermKJ96E5UDCDwYIVF1j+kJqvHCMyGb2HsBmuuOAFw==}
     engines: {node: '>=22'}
     peerDependencies:
       zod: ^4.6.6
@@ -387,6 +393,12 @@ packages:
     peerDependencies:
       zod: ^4.6.6
 
+  '@ai-sdk/provider-utils@5.0.94':
+    resolution: {integrity: sha512-ssahqh7KLM2iph6modE1FEYnkL2gV9L4vk9Gp9CEU3RwQCxWpvVjM5EnPRkcTNMwT4I2xjQvVnEF0UJpRMRXIQ==}
+    engines: {node: '>=22'}
+    peerDependencies:
+      zod: ^4.6.6
+
   '@ai-sdk/provider@2.0.5':
     resolution: {integrity: sha512-cmG40u10QFEUrYXWYom6Lo6DLR+pND3wWABTTT9Nf7zg9F7BD46KNj+STekndp9Kg5ZAIPA0WxmTI0IwRvKvvQ==}
     engines: {node: '>=18'}
@@ -397,6 +409,10 @@ packages:
 
   '@ai-sdk/provider@4.0.41':
     resolution: {integrity: sha512-C2Wb6SWavyql/QIN08f0DQy6h+1RPTIg9ux0t4WTb6t8DI12M30Lwg1lEGJ/WpLUu2Kclnt1jbex8B39tP0BZQ==}
+    engines: {node: '>=22'}
+
+  '@ai-sdk/provider@4.0.42':
+    resolution: {integrity: sha512-hfYfaDo18341zYMhsVHZdM6B0RpLxts4Cc45855/PI+LGRVIbebPvpqpsbGtHpMOsL3hMHw8EKDG+wXPinl0vw==}
     engines: {node: '>=22'}
 
   '@ai-sdk/togetherai@2.0.103':
@@ -856,8 +872,8 @@ packages:
       '@ai-sdk/provider': '>=2.0.0'
       '@ai-sdk/provider-utils': '>=3.0.0'
 
-  '@graphql-typed-document-node/core@3.2.0':
-    resolution: {integrity: sha512-mB9oAsNCm9aM3/SOv4YtBMqZbYj10R7dkq8byBqxGY/ncFwhf2oQzMV+LCRlWoDSEBJ3COiR1yeDvMtsoOsuFQ==}
+  '@graphql-typed-document-node/core@3.3.0':
+    resolution: {integrity: sha512-crK4T0JUWj6LdSnXeSRgjXk3oJ36YfeTkJSDDjCv/K7n6gW9Nb+hzfzMaaJLuR3rQNduQQY8LywKILaK0UmWVQ==}
     peerDependencies:
       graphql: ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
 
@@ -995,8 +1011,20 @@ packages:
     peerDependencies:
       '@opentelemetry/api': '>=1.0.0 <1.10.0'
 
+  '@opentelemetry/context-async-hooks@2.12.2':
+    resolution: {integrity: sha512-s0EC7I033EQTJVA3j0ZWZ7vTBMSsW0DR6XTjqg8+n85nKJ2FaIfQ8kJfL/D15NiHmJrc4EXck32mb/XW75SpXw==}
+    engines: {node: ^18.19.0 || >=20.6.0}
+    peerDependencies:
+      '@opentelemetry/api': '>=1.0.0 <1.10.0'
+
   '@opentelemetry/core@2.12.1':
     resolution: {integrity: sha512-3hr6Pj0/G0oVgIGb97IVcw9BjZ6eudonKjrmQxw7JquyU/XmVbJelkmyoU0sT/OvHGkv+r1tcrwv8MbSX7aKHw==}
+    engines: {node: ^18.19.0 || >=20.6.0}
+    peerDependencies:
+      '@opentelemetry/api': '>=1.0.0 <1.10.0'
+
+  '@opentelemetry/core@2.12.2':
+    resolution: {integrity: sha512-4co/p65IsiwdAQznSrZ/V3/ABPp7ymix48IHhTX4ay9fPfb6wXjf5kITJ8yWYGEfclTbEkNIrS1RKR3Bk6CxQg==}
     engines: {node: ^18.19.0 || >=20.6.0}
     peerDependencies:
       '@opentelemetry/api': '>=1.0.0 <1.10.0'
@@ -1073,6 +1101,12 @@ packages:
     peerDependencies:
       '@opentelemetry/api': '>=1.3.0 <1.10.0'
 
+  '@opentelemetry/resources@2.12.2':
+    resolution: {integrity: sha512-O9KHazb57JbkBl/Nj3KHxEo2yOe6FcUW/P4s8TR3GKVA4H021IeBW8OGqFlUJk8+x1+x72cJG9+R/aRh1WzAuA==}
+    engines: {node: ^18.19.0 || >=20.6.0}
+    peerDependencies:
+      '@opentelemetry/api': '>=1.3.0 <1.10.0'
+
   '@opentelemetry/sdk-logs@0.203.0':
     resolution: {integrity: sha512-vM2+rPq0Vi3nYA5akQD2f3QwossDnTDLvKbea6u/A2NZ3XDkPxMfo/PNrDoXhDUD/0pPo2CdH5ce/thn9K0kLw==}
     engines: {node: ^18.19.0 || >=20.6.0}
@@ -1117,14 +1151,26 @@ packages:
     peerDependencies:
       '@opentelemetry/api': '>=1.3.0 <1.10.0'
 
-  '@opentelemetry/sdk-trace-node@2.12.1':
-    resolution: {integrity: sha512-nRe0mimXZHknAEW2PKN9VbmML+93il5okotyDIUMhgYJ0QPM999fsh7djH6HDheyAbXO/C24t/B4fOQbNap8Vw==}
+  '@opentelemetry/sdk-trace-base@2.12.2':
+    resolution: {integrity: sha512-C51e2dioNJ2+7moAjMNcRZRhHfZbjKS7e4tlSI0t5XLrO9jtm3vRKCD7U+qANA5bnbBdphN4Y3O7FEuDE7/U6g==}
+    engines: {node: ^18.19.0 || >=20.6.0}
+    peerDependencies:
+      '@opentelemetry/api': '>=1.3.0 <1.10.0'
+
+  '@opentelemetry/sdk-trace-node@2.12.2':
+    resolution: {integrity: sha512-onzM9qYpR1VcDTpDLZGNFoWL4P8P5/G12jNMkwh0oc5pQ5PB1/TwYTFtp1byDIwz9DNOdsQaFiRSfjZAlWYnUw==}
     engines: {node: ^18.19.0 || >=20.6.0}
     peerDependencies:
       '@opentelemetry/api': '>=1.0.0 <1.10.0'
 
   '@opentelemetry/sdk-trace@2.12.1':
     resolution: {integrity: sha512-vANdmCYnn+Ka/alBKxwICMl4Koa+aQBlRC9zAZy+Ig1Obbo3RZt2oiyv+8/gET5rrBBYrO3YniPcXfwZrN01rg==}
+    engines: {node: ^18.19.0 || >=20.6.0}
+    peerDependencies:
+      '@opentelemetry/api': '>=1.3.0 <1.10.0'
+
+  '@opentelemetry/sdk-trace@2.12.2':
+    resolution: {integrity: sha512-ed/nVbQUNWvrcH9SqlZq+KXI/T2K9R8X12oU6KlDfTZNA5JfmnrOjOO4Ak+Ls3KR/hNYrq0IG5sG0TcUgYKZ7A==}
     engines: {node: ^18.19.0 || >=20.6.0}
     peerDependencies:
       '@opentelemetry/api': '>=1.3.0 <1.10.0'
@@ -1341,8 +1387,8 @@ packages:
     resolution: {integrity: sha512-t09vSN3MdfsyCHoFcTRCH/iUtG7OJ0CsjzB8cjAmKc/va/kIgeDI/TxsigdncE/4be734m0cvIYwNaV4i2XqAw==}
     engines: {node: '>=10'}
 
-  '@smithy/core@3.43.1':
-    resolution: {integrity: sha512-+nMffLRXiUz+LBS4GpzNJs77RsxPdrLIy7YP02+egIDg7Xjqxi8DcVmkeINg58Ew0yvD5VFdLuX3vx0R6IE8UA==}
+  '@smithy/core@3.43.2':
+    resolution: {integrity: sha512-8BxdzKkMzm8IoR9eraNjVh/jBM6HN+hPR/GU5vDcn9CE+FdO3AMuyH5VRcpLF1RmYfVoCe2DAX52oGJybex6yA==}
     engines: {node: '>=18.0.0'}
 
   '@smithy/eventstream-codec@4.5.2':
@@ -3820,12 +3866,12 @@ snapshots:
       aws4fetch: 1.0.20
       zod: 4.6.7
 
-  '@ai-sdk/amazon-bedrock@5.0.163(zod@4.6.7)':
+  '@ai-sdk/amazon-bedrock@5.0.165(zod@4.6.7)':
     dependencies:
-      '@ai-sdk/anthropic': 4.0.121(zod@4.6.7)
-      '@ai-sdk/openai': 4.0.136(zod@4.6.7)
-      '@ai-sdk/provider': 4.0.41
-      '@ai-sdk/provider-utils': 5.0.93(zod@4.6.7)
+      '@ai-sdk/anthropic': 4.0.123(zod@4.6.7)
+      '@ai-sdk/openai': 4.0.138(zod@4.6.7)
+      '@ai-sdk/provider': 4.0.42
+      '@ai-sdk/provider-utils': 5.0.94(zod@4.6.7)
       '@smithy/eventstream-codec': 4.5.2
       '@smithy/util-utf8': 4.5.2
       aws4fetch: 1.0.20
@@ -3837,16 +3883,16 @@ snapshots:
       '@ai-sdk/provider-utils': 4.0.69(zod@4.6.7)
       zod: 4.6.7
 
-  '@ai-sdk/anthropic@4.0.121(zod@4.6.7)':
+  '@ai-sdk/anthropic@4.0.123(zod@4.6.7)':
     dependencies:
-      '@ai-sdk/provider': 4.0.41
-      '@ai-sdk/provider-utils': 5.0.93(zod@4.6.7)
+      '@ai-sdk/provider': 4.0.42
+      '@ai-sdk/provider-utils': 5.0.94(zod@4.6.7)
       zod: 4.6.7
 
-  '@ai-sdk/azure@3.0.160(zod@4.6.7)':
+  '@ai-sdk/azure@3.0.162(zod@4.6.7)':
     dependencies:
       '@ai-sdk/deepseek': 2.0.84(zod@4.6.7)
-      '@ai-sdk/openai': 3.0.149(zod@4.6.7)
+      '@ai-sdk/openai': 3.0.150(zod@4.6.7)
       '@ai-sdk/provider': 3.0.19
       '@ai-sdk/provider-utils': 4.0.69(zod@4.6.7)
       zod: 4.6.7
@@ -3933,10 +3979,16 @@ snapshots:
       '@ai-sdk/provider-utils': 4.0.69(zod@4.6.7)
       zod: 4.6.7
 
-  '@ai-sdk/openai@4.0.136(zod@4.6.7)':
+  '@ai-sdk/openai@3.0.150(zod@4.6.7)':
     dependencies:
-      '@ai-sdk/provider': 4.0.41
-      '@ai-sdk/provider-utils': 5.0.93(zod@4.6.7)
+      '@ai-sdk/provider': 3.0.19
+      '@ai-sdk/provider-utils': 4.0.69(zod@4.6.7)
+      zod: 4.6.7
+
+  '@ai-sdk/openai@4.0.138(zod@4.6.7)':
+    dependencies:
+      '@ai-sdk/provider': 4.0.42
+      '@ai-sdk/provider-utils': 5.0.94(zod@4.6.7)
       zod: 4.6.7
 
   '@ai-sdk/perplexity@3.1.15(zod@4.6.7)':
@@ -3969,6 +4021,14 @@ snapshots:
       eventsource-parser: 3.1.1
       zod: 4.6.7
 
+  '@ai-sdk/provider-utils@5.0.94(zod@4.6.7)':
+    dependencies:
+      '@ai-sdk/provider': 4.0.42
+      '@standard-schema/spec': 1.1.0
+      '@workflow/serde': 4.1.0
+      eventsource-parser: 3.1.1
+      zod: 4.6.7
+
   '@ai-sdk/provider@2.0.5':
     dependencies:
       json-schema: 0.4.0
@@ -3978,6 +4038,10 @@ snapshots:
       json-schema: 0.4.0
 
   '@ai-sdk/provider@4.0.41':
+    dependencies:
+      json-schema: 0.4.0
+
+  '@ai-sdk/provider@4.0.42':
     dependencies:
       json-schema: 0.4.0
 
@@ -4275,7 +4339,7 @@ snapshots:
       - utf-8-validate
       - ws
 
-  '@graphql-typed-document-node/core@3.2.0(graphql@16.15.0)':
+  '@graphql-typed-document-node/core@3.3.0(graphql@16.15.0)':
     dependencies:
       graphql: 16.15.0
 
@@ -4420,6 +4484,10 @@ snapshots:
     dependencies:
       '@opentelemetry/api': 1.10.0
 
+  '@opentelemetry/context-async-hooks@2.12.2(@opentelemetry/api@1.10.0)':
+    dependencies:
+      '@opentelemetry/api': 1.10.0
+
   '@opentelemetry/core@2.12.1(@opentelemetry/api@1.10.0)':
     dependencies:
       '@opentelemetry/api': 1.10.0
@@ -4428,6 +4496,11 @@ snapshots:
   '@opentelemetry/core@2.12.1(@opentelemetry/api@1.9.1)':
     dependencies:
       '@opentelemetry/api': 1.9.1
+      '@opentelemetry/semantic-conventions': 1.45.0
+
+  '@opentelemetry/core@2.12.2(@opentelemetry/api@1.10.0)':
+    dependencies:
+      '@opentelemetry/api': 1.10.0
       '@opentelemetry/semantic-conventions': 1.45.0
 
   '@opentelemetry/exporter-logs-otlp-http@0.204.0(@opentelemetry/api@1.10.0)':
@@ -4533,6 +4606,12 @@ snapshots:
       '@opentelemetry/core': 2.12.1(@opentelemetry/api@1.10.0)
       '@opentelemetry/semantic-conventions': 1.45.0
 
+  '@opentelemetry/resources@2.12.2(@opentelemetry/api@1.10.0)':
+    dependencies:
+      '@opentelemetry/api': 1.10.0
+      '@opentelemetry/core': 2.12.2(@opentelemetry/api@1.10.0)
+      '@opentelemetry/semantic-conventions': 1.45.0
+
   '@opentelemetry/sdk-logs@0.203.0(@opentelemetry/api@1.10.0)':
     dependencies:
       '@opentelemetry/api': 1.10.0
@@ -4588,18 +4667,33 @@ snapshots:
       '@opentelemetry/sdk-trace': 2.12.1(@opentelemetry/api@1.10.0)
       '@opentelemetry/semantic-conventions': 1.45.0
 
-  '@opentelemetry/sdk-trace-node@2.12.1(@opentelemetry/api@1.10.0)':
+  '@opentelemetry/sdk-trace-base@2.12.2(@opentelemetry/api@1.10.0)':
     dependencies:
       '@opentelemetry/api': 1.10.0
-      '@opentelemetry/context-async-hooks': 2.12.1(@opentelemetry/api@1.10.0)
-      '@opentelemetry/core': 2.12.1(@opentelemetry/api@1.10.0)
-      '@opentelemetry/sdk-trace-base': 2.12.1(@opentelemetry/api@1.10.0)
+      '@opentelemetry/core': 2.12.2(@opentelemetry/api@1.10.0)
+      '@opentelemetry/resources': 2.12.2(@opentelemetry/api@1.10.0)
+      '@opentelemetry/sdk-trace': 2.12.2(@opentelemetry/api@1.10.0)
+      '@opentelemetry/semantic-conventions': 1.45.0
+
+  '@opentelemetry/sdk-trace-node@2.12.2(@opentelemetry/api@1.10.0)':
+    dependencies:
+      '@opentelemetry/api': 1.10.0
+      '@opentelemetry/context-async-hooks': 2.12.2(@opentelemetry/api@1.10.0)
+      '@opentelemetry/core': 2.12.2(@opentelemetry/api@1.10.0)
+      '@opentelemetry/sdk-trace-base': 2.12.2(@opentelemetry/api@1.10.0)
 
   '@opentelemetry/sdk-trace@2.12.1(@opentelemetry/api@1.10.0)':
     dependencies:
       '@opentelemetry/api': 1.10.0
       '@opentelemetry/core': 2.12.1(@opentelemetry/api@1.10.0)
       '@opentelemetry/resources': 2.12.1(@opentelemetry/api@1.10.0)
+      '@opentelemetry/semantic-conventions': 1.45.0
+
+  '@opentelemetry/sdk-trace@2.12.2(@opentelemetry/api@1.10.0)':
+    dependencies:
+      '@opentelemetry/api': 1.10.0
+      '@opentelemetry/core': 2.12.2(@opentelemetry/api@1.10.0)
+      '@opentelemetry/resources': 2.12.2(@opentelemetry/api@1.10.0)
       '@opentelemetry/semantic-conventions': 1.45.0
 
   '@opentelemetry/semantic-conventions@1.45.0': {}
@@ -4817,14 +4911,14 @@ snapshots:
 
   '@sindresorhus/is@4.6.0': {}
 
-  '@smithy/core@3.43.1':
+  '@smithy/core@3.43.2':
     dependencies:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
   '@smithy/eventstream-codec@4.5.2':
     dependencies:
-      '@smithy/core': 3.43.1
+      '@smithy/core': 3.43.2
       tslib: 2.9.1
 
   '@smithy/types@4.21.0':
@@ -4833,7 +4927,7 @@ snapshots:
 
   '@smithy/util-utf8@4.5.2':
     dependencies:
-      '@smithy/core': 3.43.1
+      '@smithy/core': 3.43.2
       tslib: 2.9.1
 
   '@so-ric/colorspace@1.1.6':
@@ -5055,7 +5149,7 @@ snapshots:
     dependencies:
       '@ai-sdk/amazon-bedrock': 4.0.226(zod@4.6.7)
       '@ai-sdk/anthropic': 3.0.148(zod@4.6.7)
-      '@ai-sdk/azure': 3.0.160(zod@4.6.7)
+      '@ai-sdk/azure': 3.0.162(zod@4.6.7)
       '@ai-sdk/cerebras': 2.0.102(zod@4.6.7)
       '@ai-sdk/cohere': 3.0.83(zod@4.6.7)
       '@ai-sdk/deepinfra': 2.0.100(zod@4.6.7)
@@ -5085,7 +5179,7 @@ snapshots:
       '@opentelemetry/resources': 2.12.1(@opentelemetry/api@1.10.0)
       '@opentelemetry/sdk-logs': 0.204.0(@opentelemetry/api@1.10.0)
       '@opentelemetry/sdk-trace-base': 2.12.1(@opentelemetry/api@1.10.0)
-      '@opentelemetry/sdk-trace-node': 2.12.1(@opentelemetry/api@1.10.0)
+      '@opentelemetry/sdk-trace-node': 2.12.2(@opentelemetry/api@1.10.0)
       '@opentelemetry/semantic-conventions': 1.45.0
       '@voltagent/internal': 1.0.3
       ai: 7.1.7(zod@4.6.7)
@@ -6117,7 +6211,7 @@ snapshots:
 
   graphql-request@6.1.0(graphql@16.15.0):
     dependencies:
-      '@graphql-typed-document-node/core': 3.2.0(graphql@16.15.0)
+      '@graphql-typed-document-node/core': 3.3.0(graphql@16.15.0)
       cross-fetch: 3.2.0
       graphql: 16.15.0
     transitivePeerDependencies:
