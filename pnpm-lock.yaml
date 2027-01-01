@@ -883,9 +883,9 @@ packages:
     peerDependencies:
       graphql: ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
 
-  '@hono/node-server@2.1.13':
-    resolution: {integrity: sha512-/GunSCimhJKMmv3jREzs5qk1DlWxjETtyxlqsQBSEsG7LUUeVpD2VEwrDsCqU4jdedRodnhJpOHW/64iugnQiw==}
-    engines: {node: '>=20'}
+  '@hono/node-server@2.2.0':
+    resolution: {integrity: sha512-eRiJ2DMgLE5RPSUmU/MApJpXf5TqK3RnGdqXldPExzX/90FdXN4o92r4TDSXowMSEJ6HSNJB6XfBiuiGsqdP4g==}
+    engines: {node: '>=22.12.0'}
     peerDependencies:
       hono: ^4 || ^5.0.0-0
 
@@ -1923,8 +1923,8 @@ packages:
     resolution: {integrity: sha512-oKnbhFyRIXpUuez8iBMmyEa4nbj4IOQyuhc/wy9kY7/WVPcwIO9VA668Pu8RkO7+0G76SLROeyw9CpQ061i4mA==}
     engines: {node: '>=10'}
 
-  chardet@2.2.1:
-    resolution: {integrity: sha512-ItKNBi/dUYcWB6Ys3btYdzcHppP95pi73S10dz3IZeDiGb4Y/Lld1ZcUX0zDCRuSSvbCKc93hnll0KVv331zGA==}
+  chardet@2.2.2:
+    resolution: {integrity: sha512-ILYW2ZVr90VO4vzm8H1/0lz3fR/gx3qzqa2lWLox/cCjbEppuNlhxay1E28O/QgB+yRmk+0UbagDRj8s3AkDLQ==}
 
   cheminfo-types@1.16.0:
     resolution: {integrity: sha512-j0MiXFnLRVEZg3vUr7SXm6F3HuDNVE5arfQyDMiy1w2fAcuOs3QRgVsw7aOIACvr0aqbvn85cucwt+yOu64IiQ==}
@@ -4367,7 +4367,7 @@ snapshots:
     dependencies:
       graphql: 16.15.0
 
-  '@hono/node-server@2.1.13(hono@4.13.28)':
+  '@hono/node-server@2.2.0(hono@4.13.28)':
     dependencies:
       hono: 4.13.28
 
@@ -4377,7 +4377,7 @@ snapshots:
 
   '@inquirer/external-editor@1.0.3(@types/node@26.6.12)':
     dependencies:
-      chardet: 2.2.1
+      chardet: 2.2.2
       iconv-lite: 0.7.3
     optionalDependencies:
       '@types/node': 26.6.12
@@ -4446,7 +4446,7 @@ snapshots:
 
   '@modelcontextprotocol/sdk@1.32.3(supports-color@7.2.0)(zod@4.6.7)':
     dependencies:
-      '@hono/node-server': 2.1.13(hono@4.13.28)
+      '@hono/node-server': 2.2.0(hono@4.13.28)
       ajv: 8.20.0
       ajv-formats: 3.0.1
       content-type: 1.0.5
@@ -5338,7 +5338,7 @@ snapshots:
 
   '@voltagent/server-hono@2.0.14(@voltagent/core@2.11.1(@ai-sdk/provider-utils@4.0.69(zod@4.6.7))(@ai-sdk/provider@3.0.19)(@voltagent/logger@2.0.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0))(ai@7.1.7(zod@4.6.7))(debug@4.3.2(supports-color@7.2.0))(graphql@16.15.0)(supports-color@7.2.0)(ws@8.23.4)(zod@4.6.7))(ai@7.1.7(zod@4.6.7))(supports-color@7.2.0)(zod@4.6.7)':
     dependencies:
-      '@hono/node-server': 2.1.13(hono@4.13.28)
+      '@hono/node-server': 2.2.0(hono@4.13.28)
       '@hono/swagger-ui': 0.5.3(hono@4.13.28)
       '@voltagent/a2a-server': 2.0.3(@voltagent/core@2.11.1(@ai-sdk/provider-utils@4.0.69(zod@4.6.7))(@ai-sdk/provider@3.0.19)(@voltagent/logger@2.0.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0))(ai@7.1.7(zod@4.6.7))(debug@4.3.2(supports-color@7.2.0))(graphql@16.15.0)(supports-color@7.2.0)(ws@8.23.4)(zod@4.6.7))(supports-color@7.2.0)
       '@voltagent/core': 2.11.1(@ai-sdk/provider-utils@4.0.69(zod@4.6.7))(@ai-sdk/provider@3.0.19)(@voltagent/logger@2.0.2(@opentelemetry/api@1.9.1)(supports-color@7.2.0))(ai@7.1.7(zod@4.6.7))(debug@4.3.2(supports-color@7.2.0))(graphql@16.15.0)(supports-color@7.2.0)(ws@8.23.4)(zod@4.6.7)
@@ -5625,7 +5625,7 @@ snapshots:
       ansi-styles: 4.3.0
       supports-color: 7.2.0
 
-  chardet@2.2.1: {}
+  chardet@2.2.2: {}
 
   cheminfo-types@1.16.0: {}
 
